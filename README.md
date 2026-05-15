@@ -1,4 +1,4 @@
-[2_ronin_bridge_writeup_README.md](https://github.com/user-attachments/files/27794289/2_ronin_bridge_writeup_README.md)
+
 # Web3 Security Incident Analysis — Ronin Bridge Hack (2022)
 
 > **Incident:** Ronin Network Bridge Exploit  
