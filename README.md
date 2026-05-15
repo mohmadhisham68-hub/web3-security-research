@@ -30,7 +30,7 @@ Manual and automated static analysis of a sample ERC-20 token contract. Identifi
 
 Full forensic breakdown of the Ronin Network bridge exploit — covering initial access via spearphishing, lateral movement, private key compromise, and fraudulent withdrawals. Mapped to MITRE ATT&CK techniques. Includes root cause analysis, detection failures, and recommended defensive controls.
 
-👉 [View Repository](https://github.com/mohmadhisham68-hub/ronin-bridge-writeup)
+👉 [View Repository](https://github.com/mohmadhisham68-hub/ronin-bridge-writeup/blob/main/README.md)
 
 ---
 
